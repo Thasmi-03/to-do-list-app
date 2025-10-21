@@ -1,4 +1,4 @@
-// ./components/TodoApp.jsx
+
 import React, { useState } from 'react';
 
 function TodoApp() {
@@ -20,14 +20,20 @@ function TodoApp() {
   }
 
   return (
-    <div>
+    <div className='main'>
+      <style>
+        {`
+        .main{
+        padding:10px,
+        background:blue,}`}
+      </style>
       <h1>My To-Do List</h1>
       <input
         type="text"
         value={task}
         onChange={handleChange}
         placeholder="Enter a task"
-      />
+      /> 
       <button onClick={addTask}>Add</button>
       {todos.map((t, i) => (
         <div key={i}>
@@ -40,3 +46,28 @@ function TodoApp() {
 }
 
 export default TodoApp;
+
+
+
+// Button to add the current task to the list
+////<button onClick={addTask}>Add</button> 
+// - `onClick={addTask}` means: when user clicks this button, call the addTask() function
+// - The button text "Add" is what the user sees
+
+// Loop through the 'todos' array and display each task
+//{todos.map((t, i) => (
+  // - t: the task string
+  // - i: the index of the task in the array
+  // Each task must have a unique key, so we use `key={i}`
+
+  //<div key={i}> 
+    //{/* Display the task text inside a span */}
+   // <span>{t}</span>
+
+    //{/* Button to delete this specific task */}
+    //<button onClick={() => deleteTask(i)}>Del</button>
+    // - `onClick={() => deleteTask(i)}`: when clicked, call deleteTask with this task's index
+    // - The arrow function is needed to pass the index parameter
+    // - Button text "Del" is what user sees
+  //</div>
+//))}
