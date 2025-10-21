@@ -71,3 +71,24 @@ export default TodoApp;
     // - Button text "Del" is what user sees
   //</div>
 //))}
+
+
+
+
+
+
+// 1. e
+
+// e stands for event, which is automatically passed to event handlers like onChange.
+
+// It contains information about the event, such as which element triggered it, what value it currently has, etc.
+
+// 2. e.target
+
+// target is the element that triggered the event.
+
+// In your case, it’s likely an <input> element.
+
+// 3. e.target.value
+
+// This gets the current value typed in the input field.
