@@ -1,9 +1,20 @@
-import React from 'react'
+import React, { useState } from 'react'
 
 function TodoApp() {
-  return (
-    <div>TodoApp</div>
-  )
+  const [task,setTask] =useState();
+  const [todos,setTodos] =useState([]);
+
 }
+
+
+return(
+    <div>
+        <h2>My To-Do List</h2>
+    <input type='text' value={task} onChange={handleChange} placeholder='Enter a task'/>
+<button onClick={addTask}>Add</button>
+<br />
+
+    </div>
+);
 
 export default TodoApp
