@@ -7,6 +7,16 @@ function TodoApp() {
 }
 
 
+function addTask(){
+    if(task.trim() ===""){
+        alert("please enter a task");
+
+    }
+    setTodos([todos,task]);
+    setTask()
+}
+
+
 return(
     <div>
         <h2>My To-Do List</h2>
