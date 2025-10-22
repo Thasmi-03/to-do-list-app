@@ -6,12 +6,12 @@ function TodoApp() {
   const [todos, setTodos] = useState([]);
 
   function handleChange(e) {
-    setTask(e.target.value);
+    setTask(e.target.value);// update the state in React when the user types something into an input box.
   }
 
   function addTask() {
     if (task.trim() === '') return;
-    setTodos([...todos, task]);
+    setTodos([...todos, task]);//copies all items from an array.keeps all old todos and adds the new one.
     setTask('');
   }
 
@@ -21,12 +21,6 @@ function TodoApp() {
 
   return (
     <div className='main'>
-      <style>
-        {`
-        .main{
-        padding:10px,
-        background:blue,}`}
-      </style>
       <h1>My To-Do List</h1>
       <input
         type="text"
