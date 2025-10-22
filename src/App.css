@@ -1,8 +1,29 @@
 .main{
-    width: 300px;
-    padding: 100px;
+background-color: #F9F9F9;
+  width: 300px;
+  margin: 30px auto;
+  padding: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 5 10 black;}
+
+.delete-btn{
     background-color: blue;
-    box-shadow: 4px;
-    margin:  50px auto;
-    align-items: center;
+    border: none;
+}
+.add-btn{
+    padding: 8px 16px;
+  background-color: #007BFF;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-left: 10px;
+  border-radius: 5px;
+  box-shadow: 0 0 5px 2px #F9F9F9;
+}
+.input{
+    padding: 8px;
+    border-radius: 8px;
+    border-color: #F9F9F9;
+    margin-left: 4px;
+
 }

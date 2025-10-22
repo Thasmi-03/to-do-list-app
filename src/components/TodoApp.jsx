@@ -10,7 +10,10 @@ function TodoApp() {
   }
 
   function addTask() {
-    if (task.trim() === '') return;
+    if (task.trim() === ''){
+      alert("Enter a task")
+      return;
+    } 
     setTodos([...todos, task]);//copies all items from an array.keeps all old todos and adds the new one.
     setTask('');
   }
@@ -28,11 +31,13 @@ function TodoApp() {
         onChange={handleChange}
         placeholder="Enter a task"
       /> 
-      <button onClick={addTask}>Add</button>
+      <button className='add-btn'  onClick={addTask}>Add</button>
       {todos.map((t, i) => (
         <div key={i}>
           <span>{t}</span>
-          <button onClick={() => deleteTask(i)}>Del</button>
+          <button 
+          className='delete-btn'
+          onClick={() => deleteTask(i)}>Del</button>
         </div>
       ))}
     </div>
