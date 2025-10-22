@@ -14,6 +14,18 @@ function TodoApp() {
       alert("Enter a task")
       return;
     } 
+   
+      // Using filter to check for duplicates
+    const duplicateTasks = todos.filter(
+      (existingTask) => existingTask.toLowerCase().trim() === task.toLowerCase().trim()
+    );
+
+    if (duplicateTasks.length > 0) {
+      alert("This task already exists!");
+      return;
+    }
+
+
     setTodos([...todos, task]);//copies all items from an array.keeps all old todos and adds the new one.
     setTask('');
   }
